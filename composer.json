@@ -1,0 +1,9 @@
+{
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.0"
+  },
+  "scripts": {
+    "format": "php-cs-fixer fix",
+    "format:dry": "php-cs-fixer fix --dry-run --diff"
+  }
+}
