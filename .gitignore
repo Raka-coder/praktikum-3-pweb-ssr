@@ -1,0 +1,37 @@
+# Dependencies
+/vendor/
+
+# Composer
+composer.lock
+
+# # Database config (contains credentials)
+# config/Database.php
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+tmp/
+temp/
+
+# PHP CS Fixer
+.php-cs-fixer.cache
+.php-cs-fixer.dist.php.cache
